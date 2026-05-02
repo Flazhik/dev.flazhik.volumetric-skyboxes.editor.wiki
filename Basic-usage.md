@@ -27,6 +27,8 @@ Let's export it. Press **Go back** and click this button.
 
 Launch (or restart) ULTRAKILL.
 
+![Menu](https://i.imgur.com/DXoz1Xt.png)
+
 ![Masterpiece](https://i.imgur.com/pAKsR0L.gif)
 
-Isn't it beautiful?
+Beautiful, isn't it?
