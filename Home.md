@@ -1,1 +1,3 @@
-Welcome to the dev.flazhik.volumetric-skyboxes.editor wiki!
+* [Installation](Installation)
+* [Skybox settings](Skybox-Settings)
+* [Basic usage](Basic-usage)
