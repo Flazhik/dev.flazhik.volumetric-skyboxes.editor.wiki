@@ -1,6 +1,6 @@
 If you already have a Rude Editor Unity project deployed somewhere, I would recommend just using it as a backbone for your project: custom maps and skyboxes won't conflict and you'd have ULTRAKILL assets at your disposal
 
-You can either install it via git or using a tarball. If you don't have Git install, download a tarball [from here](https://github.com/Flazhik/dev.flazhik.volumetric-skyboxes.editor/releases/download/v1.0.0/volumetric-skyboxes-editor.tar.gz)
+You can either install it via git or using a tarball. If Git isn't installed on your system, download a tarball [from here](https://github.com/Flazhik/dev.flazhik.volumetric-skyboxes.editor/releases/download/v1.0.0/volumetric-skyboxes-editor.tar.gz)
 
 If you're still unwilling to do this, just create an empty Unity 3D project with Unity version **2022.3**
 
