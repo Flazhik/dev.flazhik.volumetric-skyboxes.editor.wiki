@@ -17,3 +17,5 @@ Not gonna lie, it took me quite a bit of work on Ultrakill's logic to make it wo
 Even in vanilla Ultrakill, portals are a complicated system and can often behave in ways you might not expect, so keep that in mind.
 
 For more information, visit the [Ultrakill Custom Levels Wiki](https://ultrakillcustoms.miraheze.org/wiki/Portal). I also highly recommend installing the [Portal Helper extension](https://ultrakillcustoms.miraheze.org/wiki/Portal_Helper).
+
+Here's a [test skybox](https://drive.google.com/file/d/1pAZaDKLNnqiDnJyYPxuHftGa2gDBeRuC/view?usp=sharing) that utilizes portals in case you need a reference
