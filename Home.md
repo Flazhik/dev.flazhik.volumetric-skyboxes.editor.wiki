@@ -1,4 +1,5 @@
 * [Installation](Installation)
 * [Skybox settings](Skybox-Settings)
 * [Basic usage](Basic-usage)
+* [Cybergrind Events](Cybergrind-Events)
 * [Portals](Portals)
