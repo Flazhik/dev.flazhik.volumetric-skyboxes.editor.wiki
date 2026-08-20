@@ -9,8 +9,8 @@ Not gonna lie, it took me quite a bit of work on Ultrakill's logic to make it wo
 
 ### Here's what you need to know before you start:
 
+- ⚠️ In Volumetric Skyboxes, portals serve strictly a visual purpose. The player's camera is capable of travelling through them, but portals have no effective influence over any other aspect of gameplay. Nothing gets to traverse a portal except the player's camera. Projectiles, enemies, coins, ricoshots - nothing.
 - In a regular campaign, portals teleport the player. In our case, however, we only need to maintain the illusion, so the skybox GameObject is teleported instead. No other object in the scene is affected by portals.
-- Nothing gets to traverse a portal except the player's camera. Projectiles, enemies, coins, ricoshots - nothing.
 - Portals are not friendly to particles. Yes, yes, I'm aware of `PortalAwareParticleSystem`, but for now, assume they don't play nice with each other. Expect rendering issues, especially with some effect skyboxes enabled.
 - Ultrakill components are built around the premise that the player gets teleported during portal traversal, not their surroundings. This leads to the unfortunate side effect of some components going nuts when their world position changes unexpectedly during traversal. I've patched `MovingPlatform` and `Follow` to work properly with skybox portals, but other components may still run into problems.
 
